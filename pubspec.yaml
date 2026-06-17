@@ -1,0 +1,39 @@
+name: flutter_application_2
+description: "Application de gestion financière PME Ouaga-Distribution"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.11.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Gestion d'état
+  provider: ^6.1.1
+  # Stockage local (Hive)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  # PDF
+  pdf: ^3.10.7
+  printing: ^5.11.1
+  # Utilitaires
+  intl: ^0.18.1
+  uuid: ^4.2.1
+  share_plus: ^7.2.1
+  path_provider: ^2.1.1
+  cupertino_icons: ^1.0.8
+  # HTTP pour la synchronisation PHP (Ajout recommandé)
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Générateurs pour Hive et code
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
